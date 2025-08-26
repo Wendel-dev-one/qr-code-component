@@ -1,7 +1,5 @@
 # Frontend Mentor - QR code component
 
-![Design preview for the QR code component coding challenge](./preview.jpg)
-
 ## Olá, bem vindo! 👋
 
 Este é o meu primeiro deafio do frontend mentor. Fiquei feliz que consegui realizá-lo sem defifuldade. Fiz tudo do jeito mais parecido com o design proposto. 
