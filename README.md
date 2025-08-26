@@ -2,7 +2,7 @@
 
 ## Olá, bem vindo! 👋
 
-Este é o meu primeiro deafio do frontend mentor. Fiquei feliz que consegui realizá-lo sem defifuldade. Fiz tudo do jeito mais parecido com o design proposto. 
+Este é o meu primeiro desafio do Frontend Mentor. Fiquei feliz que consegui realizá-lo sem dificuldade. Fiz tudo do jeito mais parecido com o design proposto. 
 
 Estou aqui para melhorar cada vez mais minhas habilidades de programdor. Espero que esteja bom aos olhos de alguém profissional.
 
